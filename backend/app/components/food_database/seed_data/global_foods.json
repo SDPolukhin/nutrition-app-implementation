@@ -1,0 +1,578 @@
+{
+  "version": 1,
+  "generated_at": "2026-05-20T00:00:00Z",
+  "entries": [
+    {
+      "external_id": "seed:white-rice-raw",
+      "name_en": "White rice, raw",
+      "name_ru": "Рис белый, сырой",
+      "protein_per_100g": 7, "carbs_per_100g": 80, "fat_per_100g": 1, "calories_per_100g": 365,
+      "servings": [{"label": "cup", "grams": 185}]
+    },
+    {
+      "external_id": "seed:white-rice-cooked",
+      "name_en": "White rice, cooked",
+      "name_ru": "Рис белый, отварной",
+      "protein_per_100g": 3, "carbs_per_100g": 28, "fat_per_100g": 0, "calories_per_100g": 130,
+      "servings": [{"label": "cup", "grams": 158}]
+    },
+    {
+      "external_id": "seed:brown-rice-raw",
+      "name_en": "Brown rice, raw",
+      "name_ru": "Рис бурый, сырой",
+      "protein_per_100g": 8, "carbs_per_100g": 76, "fat_per_100g": 3, "calories_per_100g": 367,
+      "servings": [{"label": "cup", "grams": 185}]
+    },
+    {
+      "external_id": "seed:brown-rice-cooked",
+      "name_en": "Brown rice, cooked",
+      "name_ru": "Рис бурый, отварной",
+      "protein_per_100g": 3, "carbs_per_100g": 24, "fat_per_100g": 1, "calories_per_100g": 112,
+      "servings": [{"label": "cup", "grams": 195}]
+    },
+    {
+      "external_id": "seed:oats-rolled-raw",
+      "name_en": "Rolled oats, raw",
+      "name_ru": "Овсяные хлопья, сухие",
+      "protein_per_100g": 13, "carbs_per_100g": 67, "fat_per_100g": 7, "calories_per_100g": 379,
+      "servings": [{"label": "cup", "grams": 81}]
+    },
+    {
+      "external_id": "seed:oatmeal-cooked",
+      "name_en": "Oatmeal, cooked in water",
+      "name_ru": "Овсяная каша на воде",
+      "protein_per_100g": 3, "carbs_per_100g": 12, "fat_per_100g": 1, "calories_per_100g": 71,
+      "servings": [{"label": "cup", "grams": 234}]
+    },
+    {
+      "external_id": "seed:buckwheat-raw",
+      "name_en": "Buckwheat groats, raw",
+      "name_ru": "Гречневая крупа, сырая",
+      "protein_per_100g": 13, "carbs_per_100g": 71, "fat_per_100g": 3, "calories_per_100g": 343,
+      "servings": [{"label": "cup", "grams": 170}]
+    },
+    {
+      "external_id": "seed:buckwheat-cooked",
+      "name_en": "Buckwheat, cooked",
+      "name_ru": "Гречка отварная",
+      "protein_per_100g": 3, "carbs_per_100g": 20, "fat_per_100g": 1, "calories_per_100g": 92,
+      "servings": [{"label": "cup", "grams": 168}]
+    },
+    {
+      "external_id": "seed:pasta-dry",
+      "name_en": "Pasta, dry",
+      "name_ru": "Макароны, сухие",
+      "protein_per_100g": 13, "carbs_per_100g": 75, "fat_per_100g": 2, "calories_per_100g": 371
+    },
+    {
+      "external_id": "seed:pasta-cooked",
+      "name_en": "Pasta, cooked",
+      "name_ru": "Макароны, отварные",
+      "protein_per_100g": 6, "carbs_per_100g": 31, "fat_per_100g": 1, "calories_per_100g": 158,
+      "servings": [{"label": "cup", "grams": 140}]
+    },
+    {
+      "external_id": "seed:wheat-flour",
+      "name_en": "Wheat flour, all-purpose",
+      "name_ru": "Мука пшеничная, общего назначения",
+      "protein_per_100g": 10, "carbs_per_100g": 76, "fat_per_100g": 1, "calories_per_100g": 364,
+      "servings": [{"label": "cup", "grams": 125}, {"label": "tablespoon", "grams": 8}]
+    },
+    {
+      "external_id": "seed:semolina-raw",
+      "name_en": "Semolina, raw",
+      "name_ru": "Манная крупа, сырая",
+      "protein_per_100g": 12, "carbs_per_100g": 73, "fat_per_100g": 1, "calories_per_100g": 360
+    },
+    {
+      "external_id": "seed:lentils-cooked",
+      "name_en": "Lentils, cooked",
+      "name_ru": "Чечевица отварная",
+      "protein_per_100g": 9, "carbs_per_100g": 20, "fat_per_100g": 0, "calories_per_100g": 116,
+      "servings": [{"label": "cup", "grams": 198}]
+    },
+    {
+      "external_id": "seed:chickpeas-cooked",
+      "name_en": "Chickpeas, cooked",
+      "name_ru": "Нут отварной",
+      "protein_per_100g": 9, "carbs_per_100g": 27, "fat_per_100g": 3, "calories_per_100g": 164,
+      "servings": [{"label": "cup", "grams": 164}]
+    },
+    {
+      "external_id": "seed:white-beans-cooked",
+      "name_en": "White beans, cooked",
+      "name_ru": "Фасоль белая, отварная",
+      "protein_per_100g": 9, "carbs_per_100g": 25, "fat_per_100g": 0, "calories_per_100g": 139,
+      "servings": [{"label": "cup", "grams": 179}]
+    },
+    {
+      "external_id": "seed:kidney-beans-cooked",
+      "name_en": "Red kidney beans, cooked",
+      "name_ru": "Фасоль красная, отварная",
+      "protein_per_100g": 9, "carbs_per_100g": 23, "fat_per_100g": 1, "calories_per_100g": 127,
+      "servings": [{"label": "cup", "grams": 177}]
+    },
+    {
+      "external_id": "seed:bread-rye",
+      "name_en": "Rye bread",
+      "name_ru": "Хлеб ржаной",
+      "protein_per_100g": 9, "carbs_per_100g": 48, "fat_per_100g": 3, "calories_per_100g": 259,
+      "servings": [{"label": "serving", "grams": 32, "is_default": true}]
+    },
+    {
+      "external_id": "seed:bread-white",
+      "name_en": "White bread",
+      "name_ru": "Хлеб пшеничный",
+      "protein_per_100g": 9, "carbs_per_100g": 49, "fat_per_100g": 3, "calories_per_100g": 265,
+      "servings": [{"label": "serving", "grams": 30, "is_default": true}]
+    },
+    {
+      "external_id": "seed:lavash",
+      "name_en": "Lavash flatbread",
+      "name_ru": "Лаваш",
+      "protein_per_100g": 9, "carbs_per_100g": 56, "fat_per_100g": 1, "calories_per_100g": 274
+    },
+    {
+      "external_id": "seed:chicken-breast-raw",
+      "name_en": "Chicken breast, skinless, raw",
+      "name_ru": "Куриная грудка, без кожи, сырая",
+      "protein_per_100g": 22, "carbs_per_100g": 0, "fat_per_100g": 3, "calories_per_100g": 114,
+      "servings": [{"label": "serving", "grams": 120, "is_default": true}]
+    },
+    {
+      "external_id": "seed:chicken-breast-cooked",
+      "name_en": "Chicken breast, cooked",
+      "name_ru": "Куриная грудка, приготовленная",
+      "protein_per_100g": 31, "carbs_per_100g": 0, "fat_per_100g": 4, "calories_per_100g": 165
+    },
+    {
+      "external_id": "seed:chicken-thigh-raw",
+      "name_en": "Chicken thigh, skinless, raw",
+      "name_ru": "Куриное бедро, без кожи, сырое",
+      "protein_per_100g": 19, "carbs_per_100g": 0, "fat_per_100g": 4, "calories_per_100g": 119,
+      "servings": [{"label": "serving", "grams": 100, "is_default": true}]
+    },
+    {
+      "external_id": "seed:chicken-thigh-cooked",
+      "name_en": "Chicken thigh, cooked",
+      "name_ru": "Куриное бедро, приготовленное",
+      "protein_per_100g": 26, "carbs_per_100g": 0, "fat_per_100g": 11, "calories_per_100g": 209
+    },
+    {
+      "external_id": "seed:beef-ground-80-raw",
+      "name_en": "Ground beef, 80% lean, raw",
+      "name_ru": "Говяжий фарш, 80% постного, сырой",
+      "protein_per_100g": 17, "carbs_per_100g": 0, "fat_per_100g": 20, "calories_per_100g": 254
+    },
+    {
+      "external_id": "seed:beef-ground-90-raw",
+      "name_en": "Ground beef, 90% lean, raw",
+      "name_ru": "Говяжий фарш, 90% постного, сырой",
+      "protein_per_100g": 20, "carbs_per_100g": 0, "fat_per_100g": 10, "calories_per_100g": 176
+    },
+    {
+      "external_id": "seed:beef-sirloin-raw",
+      "name_en": "Beef sirloin steak, raw",
+      "name_ru": "Говяжий стейк, вырезка, сырой",
+      "protein_per_100g": 22, "carbs_per_100g": 0, "fat_per_100g": 7, "calories_per_100g": 158
+    },
+    {
+      "external_id": "seed:pork-loin-raw",
+      "name_en": "Pork loin, raw",
+      "name_ru": "Свинина, корейка, сырая",
+      "protein_per_100g": 21, "carbs_per_100g": 0, "fat_per_100g": 6, "calories_per_100g": 143
+    },
+    {
+      "external_id": "seed:pork-shoulder-raw",
+      "name_en": "Pork shoulder, raw",
+      "name_ru": "Свинина, лопатка, сырая",
+      "protein_per_100g": 17, "carbs_per_100g": 0, "fat_per_100g": 16, "calories_per_100g": 213
+    },
+    {
+      "external_id": "seed:salmon-atlantic-raw",
+      "name_en": "Atlantic salmon, raw",
+      "name_ru": "Лосось атлантический, сырой",
+      "protein_per_100g": 20, "carbs_per_100g": 0, "fat_per_100g": 13, "calories_per_100g": 208
+    },
+    {
+      "external_id": "seed:mackerel-raw",
+      "name_en": "Mackerel, raw",
+      "name_ru": "Скумбрия, сырая",
+      "protein_per_100g": 19, "carbs_per_100g": 0, "fat_per_100g": 14, "calories_per_100g": 205
+    },
+    {
+      "external_id": "seed:herring-raw",
+      "name_en": "Herring, raw",
+      "name_ru": "Сельдь, сырая",
+      "protein_per_100g": 18, "carbs_per_100g": 0, "fat_per_100g": 9, "calories_per_100g": 158
+    },
+    {
+      "external_id": "seed:tuna-raw",
+      "name_en": "Tuna, raw",
+      "name_ru": "Тунец, сырой",
+      "protein_per_100g": 23, "carbs_per_100g": 0, "fat_per_100g": 5, "calories_per_100g": 130
+    },
+    {
+      "external_id": "seed:cod-raw",
+      "name_en": "Cod, raw",
+      "name_ru": "Треска, сырая",
+      "protein_per_100g": 18, "carbs_per_100g": 0, "fat_per_100g": 1, "calories_per_100g": 82
+    },
+    {
+      "external_id": "seed:shrimp-raw",
+      "name_en": "Shrimp, raw",
+      "name_ru": "Креветки, сырые",
+      "protein_per_100g": 24, "carbs_per_100g": 0, "fat_per_100g": 0, "calories_per_100g": 99
+    },
+    {
+      "external_id": "seed:egg-whole-raw",
+      "name_en": "Egg, whole, raw",
+      "name_ru": "Яйцо куриное, сырое",
+      "protein_per_100g": 13, "carbs_per_100g": 1, "fat_per_100g": 10, "calories_per_100g": 143,
+      "servings": [{"label": "serving", "grams": 50, "is_default": true}]
+    },
+    {
+      "external_id": "seed:milk-whole",
+      "name_en": "Whole milk (3.2%)",
+      "name_ru": "Молоко, 3,2%",
+      "protein_per_100g": 3, "carbs_per_100g": 5, "fat_per_100g": 3, "calories_per_100g": 61,
+      "servings": [{"label": "cup", "grams": 244}]
+    },
+    {
+      "external_id": "seed:milk-low-fat",
+      "name_en": "Low-fat milk (1%)",
+      "name_ru": "Молоко, 1%",
+      "protein_per_100g": 3, "carbs_per_100g": 5, "fat_per_100g": 1, "calories_per_100g": 42,
+      "servings": [{"label": "cup", "grams": 244}]
+    },
+    {
+      "external_id": "seed:kefir-1pct",
+      "name_en": "Kefir, 1% fat",
+      "name_ru": "Кефир, 1%",
+      "protein_per_100g": 3, "carbs_per_100g": 4, "fat_per_100g": 1, "calories_per_100g": 41,
+      "servings": [{"label": "cup", "grams": 243}]
+    },
+    {
+      "external_id": "seed:smetana-20pct",
+      "name_en": "Sour cream (smetana), 20% fat",
+      "name_ru": "Сметана, 20%",
+      "protein_per_100g": 3, "carbs_per_100g": 3, "fat_per_100g": 20, "calories_per_100g": 206,
+      "servings": [{"label": "tablespoon", "grams": 12}]
+    },
+    {
+      "external_id": "seed:tvorog-5pct",
+      "name_en": "Tvorog (quark), 5% fat",
+      "name_ru": "Творог, 5%",
+      "protein_per_100g": 17, "carbs_per_100g": 1, "fat_per_100g": 5, "calories_per_100g": 121
+    },
+    {
+      "external_id": "seed:hard-cheese-russian",
+      "name_en": "Hard cheese, Russian style (~50% fat in dry matter)",
+      "name_ru": "Сыр Российский (~50%)",
+      "protein_per_100g": 24, "carbs_per_100g": 0, "fat_per_100g": 30, "calories_per_100g": 363
+    },
+    {
+      "external_id": "seed:butter",
+      "name_en": "Butter, unsalted",
+      "name_ru": "Сливочное масло, несолёное",
+      "protein_per_100g": 1, "carbs_per_100g": 1, "fat_per_100g": 81, "calories_per_100g": 717,
+      "servings": [{"label": "tablespoon", "grams": 14}]
+    },
+    {
+      "external_id": "seed:yogurt-plain-whole",
+      "name_en": "Plain yogurt, whole",
+      "name_ru": "Йогурт натуральный",
+      "protein_per_100g": 4, "carbs_per_100g": 5, "fat_per_100g": 3, "calories_per_100g": 61,
+      "servings": [{"label": "cup", "grams": 245}]
+    },
+    {
+      "external_id": "seed:potato-raw",
+      "name_en": "Potato, raw",
+      "name_ru": "Картофель, сырой",
+      "protein_per_100g": 2, "carbs_per_100g": 17, "fat_per_100g": 0, "calories_per_100g": 77,
+      "servings": [{"label": "serving", "grams": 213, "is_default": true}]
+    },
+    {
+      "external_id": "seed:onion-raw",
+      "name_en": "Onion, raw",
+      "name_ru": "Лук репчатый, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 9, "fat_per_100g": 0, "calories_per_100g": 40,
+      "servings": [{"label": "serving", "grams": 110, "is_default": true}]
+    },
+    {
+      "external_id": "seed:carrot-raw",
+      "name_en": "Carrot, raw",
+      "name_ru": "Морковь, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 10, "fat_per_100g": 0, "calories_per_100g": 41,
+      "servings": [{"label": "serving", "grams": 61, "is_default": true}]
+    },
+    {
+      "external_id": "seed:tomato-raw",
+      "name_en": "Tomato, raw",
+      "name_ru": "Помидор, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 4, "fat_per_100g": 0, "calories_per_100g": 18,
+      "servings": [{"label": "serving", "grams": 123, "is_default": true}]
+    },
+    {
+      "external_id": "seed:cucumber-raw",
+      "name_en": "Cucumber, raw",
+      "name_ru": "Огурец, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 4, "fat_per_100g": 0, "calories_per_100g": 15,
+      "servings": [{"label": "serving", "grams": 301, "is_default": true}]
+    },
+    {
+      "external_id": "seed:cabbage-raw",
+      "name_en": "Cabbage, raw",
+      "name_ru": "Капуста белокочанная, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 6, "fat_per_100g": 0, "calories_per_100g": 25
+    },
+    {
+      "external_id": "seed:bell-pepper-red-raw",
+      "name_en": "Bell pepper, red, raw",
+      "name_ru": "Перец болгарский красный, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 6, "fat_per_100g": 0, "calories_per_100g": 31,
+      "servings": [{"label": "serving", "grams": 119, "is_default": true}]
+    },
+    {
+      "external_id": "seed:beet-raw",
+      "name_en": "Beet, raw",
+      "name_ru": "Свёкла, сырая",
+      "protein_per_100g": 2, "carbs_per_100g": 10, "fat_per_100g": 0, "calories_per_100g": 43,
+      "servings": [{"label": "serving", "grams": 82, "is_default": true}]
+    },
+    {
+      "external_id": "seed:garlic-raw",
+      "name_en": "Garlic, raw",
+      "name_ru": "Чеснок, сырой",
+      "protein_per_100g": 6, "carbs_per_100g": 33, "fat_per_100g": 1, "calories_per_100g": 149,
+      "servings": [{"label": "serving", "grams": 3, "is_default": true}]
+    },
+    {
+      "external_id": "seed:lettuce-raw",
+      "name_en": "Lettuce, raw",
+      "name_ru": "Салат листовой, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 3, "fat_per_100g": 0, "calories_per_100g": 15
+    },
+    {
+      "external_id": "seed:spinach-raw",
+      "name_en": "Spinach, raw",
+      "name_ru": "Шпинат, сырой",
+      "protein_per_100g": 3, "carbs_per_100g": 4, "fat_per_100g": 0, "calories_per_100g": 23,
+      "servings": [{"label": "cup", "grams": 30}]
+    },
+    {
+      "external_id": "seed:broccoli-raw",
+      "name_en": "Broccoli, raw",
+      "name_ru": "Брокколи, сырая",
+      "protein_per_100g": 3, "carbs_per_100g": 7, "fat_per_100g": 0, "calories_per_100g": 34,
+      "servings": [{"label": "cup", "grams": 91}]
+    },
+    {
+      "external_id": "seed:cauliflower-raw",
+      "name_en": "Cauliflower, raw",
+      "name_ru": "Цветная капуста, сырая",
+      "protein_per_100g": 2, "carbs_per_100g": 5, "fat_per_100g": 0, "calories_per_100g": 25,
+      "servings": [{"label": "cup", "grams": 107}]
+    },
+    {
+      "external_id": "seed:zucchini-raw",
+      "name_en": "Zucchini, raw",
+      "name_ru": "Кабачок, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 3, "fat_per_100g": 0, "calories_per_100g": 17
+    },
+    {
+      "external_id": "seed:eggplant-raw",
+      "name_en": "Eggplant, raw",
+      "name_ru": "Баклажан, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 6, "fat_per_100g": 0, "calories_per_100g": 25
+    },
+    {
+      "external_id": "seed:pumpkin-raw",
+      "name_en": "Pumpkin, raw",
+      "name_ru": "Тыква, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 7, "fat_per_100g": 0, "calories_per_100g": 26
+    },
+    {
+      "external_id": "seed:radish-raw",
+      "name_en": "Radish, raw",
+      "name_ru": "Редис, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 3, "fat_per_100g": 0, "calories_per_100g": 16
+    },
+    {
+      "external_id": "seed:dill-fresh",
+      "name_en": "Dill, fresh",
+      "name_ru": "Укроп свежий",
+      "protein_per_100g": 4, "carbs_per_100g": 7, "fat_per_100g": 1, "calories_per_100g": 43
+    },
+    {
+      "external_id": "seed:parsley-fresh",
+      "name_en": "Parsley, fresh",
+      "name_ru": "Петрушка свежая",
+      "protein_per_100g": 3, "carbs_per_100g": 6, "fat_per_100g": 1, "calories_per_100g": 36
+    },
+    {
+      "external_id": "seed:mushroom-button-raw",
+      "name_en": "White button mushroom, raw",
+      "name_ru": "Шампиньоны, сырые",
+      "protein_per_100g": 3, "carbs_per_100g": 3, "fat_per_100g": 0, "calories_per_100g": 22
+    },
+    {
+      "external_id": "seed:apple-raw",
+      "name_en": "Apple, raw",
+      "name_ru": "Яблоко, сырое",
+      "protein_per_100g": 0, "carbs_per_100g": 14, "fat_per_100g": 0, "calories_per_100g": 52,
+      "servings": [{"label": "serving", "grams": 182, "is_default": true}]
+    },
+    {
+      "external_id": "seed:banana-raw",
+      "name_en": "Banana, raw",
+      "name_ru": "Банан, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 23, "fat_per_100g": 0, "calories_per_100g": 89,
+      "servings": [{"label": "serving", "grams": 118, "is_default": true}]
+    },
+    {
+      "external_id": "seed:pear-raw",
+      "name_en": "Pear, raw",
+      "name_ru": "Груша, сырая",
+      "protein_per_100g": 0, "carbs_per_100g": 15, "fat_per_100g": 0, "calories_per_100g": 57,
+      "servings": [{"label": "serving", "grams": 178, "is_default": true}]
+    },
+    {
+      "external_id": "seed:orange-raw",
+      "name_en": "Orange, raw",
+      "name_ru": "Апельсин, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 12, "fat_per_100g": 0, "calories_per_100g": 47,
+      "servings": [{"label": "serving", "grams": 131, "is_default": true}]
+    },
+    {
+      "external_id": "seed:grape-raw",
+      "name_en": "Grape, raw",
+      "name_ru": "Виноград, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 18, "fat_per_100g": 0, "calories_per_100g": 69,
+      "servings": [{"label": "cup", "grams": 151}]
+    },
+    {
+      "external_id": "seed:watermelon-raw",
+      "name_en": "Watermelon, raw",
+      "name_ru": "Арбуз",
+      "protein_per_100g": 1, "carbs_per_100g": 8, "fat_per_100g": 0, "calories_per_100g": 30,
+      "servings": [{"label": "cup", "grams": 152}]
+    },
+    {
+      "external_id": "seed:lemon-raw",
+      "name_en": "Lemon, raw",
+      "name_ru": "Лимон, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 9, "fat_per_100g": 0, "calories_per_100g": 29,
+      "servings": [{"label": "serving", "grams": 58, "is_default": true}]
+    },
+    {
+      "external_id": "seed:strawberry-raw",
+      "name_en": "Strawberry, raw",
+      "name_ru": "Клубника, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 8, "fat_per_100g": 0, "calories_per_100g": 32,
+      "servings": [{"label": "cup", "grams": 152}]
+    },
+    {
+      "external_id": "seed:raspberry-raw",
+      "name_en": "Raspberry, raw",
+      "name_ru": "Малина, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 12, "fat_per_100g": 1, "calories_per_100g": 52,
+      "servings": [{"label": "cup", "grams": 123}]
+    },
+    {
+      "external_id": "seed:blueberry-raw",
+      "name_en": "Blueberry, raw",
+      "name_ru": "Черника, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 14, "fat_per_100g": 0, "calories_per_100g": 57,
+      "servings": [{"label": "cup", "grams": 148}]
+    },
+    {
+      "external_id": "seed:plum-raw",
+      "name_en": "Plum, raw",
+      "name_ru": "Слива, сырая",
+      "protein_per_100g": 1, "carbs_per_100g": 11, "fat_per_100g": 0, "calories_per_100g": 46,
+      "servings": [{"label": "serving", "grams": 66, "is_default": true}]
+    },
+    {
+      "external_id": "seed:peach-raw",
+      "name_en": "Peach, raw",
+      "name_ru": "Персик, сырой",
+      "protein_per_100g": 1, "carbs_per_100g": 10, "fat_per_100g": 0, "calories_per_100g": 39,
+      "servings": [{"label": "serving", "grams": 150, "is_default": true}]
+    },
+    {
+      "external_id": "seed:walnut",
+      "name_en": "Walnut",
+      "name_ru": "Грецкий орех",
+      "protein_per_100g": 15, "carbs_per_100g": 14, "fat_per_100g": 65, "calories_per_100g": 654,
+      "servings": [{"label": "cup", "grams": 117}]
+    },
+    {
+      "external_id": "seed:almond",
+      "name_en": "Almond",
+      "name_ru": "Миндаль",
+      "protein_per_100g": 21, "carbs_per_100g": 22, "fat_per_100g": 50, "calories_per_100g": 579,
+      "servings": [{"label": "cup", "grams": 143}]
+    },
+    {
+      "external_id": "seed:sunflower-seed",
+      "name_en": "Sunflower seed, hulled",
+      "name_ru": "Семечки подсолнечника, очищенные",
+      "protein_per_100g": 21, "carbs_per_100g": 20, "fat_per_100g": 51, "calories_per_100g": 584
+    },
+    {
+      "external_id": "seed:peanut",
+      "name_en": "Peanut, raw",
+      "name_ru": "Арахис, сырой",
+      "protein_per_100g": 26, "carbs_per_100g": 16, "fat_per_100g": 49, "calories_per_100g": 567
+    },
+    {
+      "external_id": "seed:sunflower-oil",
+      "name_en": "Sunflower oil",
+      "name_ru": "Подсолнечное масло",
+      "protein_per_100g": 0, "carbs_per_100g": 0, "fat_per_100g": 100, "calories_per_100g": 884,
+      "servings": [{"label": "tablespoon", "grams": 14}]
+    },
+    {
+      "external_id": "seed:olive-oil",
+      "name_en": "Olive oil",
+      "name_ru": "Оливковое масло",
+      "protein_per_100g": 0, "carbs_per_100g": 0, "fat_per_100g": 100, "calories_per_100g": 884,
+      "servings": [{"label": "tablespoon", "grams": 14}]
+    },
+    {
+      "external_id": "seed:lard",
+      "name_en": "Lard",
+      "name_ru": "Сало",
+      "protein_per_100g": 0, "carbs_per_100g": 0, "fat_per_100g": 100, "calories_per_100g": 902
+    },
+    {
+      "external_id": "seed:sugar-white",
+      "name_en": "Sugar, white",
+      "name_ru": "Сахар-песок",
+      "protein_per_100g": 0, "carbs_per_100g": 100, "fat_per_100g": 0, "calories_per_100g": 387,
+      "servings": [{"label": "teaspoon", "grams": 4}, {"label": "tablespoon", "grams": 12}]
+    },
+    {
+      "external_id": "seed:honey",
+      "name_en": "Honey",
+      "name_ru": "Мёд",
+      "protein_per_100g": 0, "carbs_per_100g": 82, "fat_per_100g": 0, "calories_per_100g": 304,
+      "servings": [{"label": "tablespoon", "grams": 21}]
+    },
+    {
+      "external_id": "seed:salt",
+      "name_en": "Salt",
+      "name_ru": "Соль поваренная",
+      "protein_per_100g": 0, "carbs_per_100g": 0, "fat_per_100g": 0, "calories_per_100g": 0,
+      "servings": [{"label": "teaspoon", "grams": 6}]
+    },
+    {
+      "external_id": "seed:mayonnaise",
+      "name_en": "Mayonnaise",
+      "name_ru": "Майонез",
+      "protein_per_100g": 1, "carbs_per_100g": 1, "fat_per_100g": 75, "calories_per_100g": 680,
+      "servings": [{"label": "tablespoon", "grams": 14}]
+    }
+  ]
+}

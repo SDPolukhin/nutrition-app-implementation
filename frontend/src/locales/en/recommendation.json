@@ -1,0 +1,46 @@
+{
+  "page": {
+    "title": "Meal recommendations",
+    "subtitle": "Get a short list of dinner ideas tuned to your preferences and what's currently in your inventory.",
+    "preferences_link": "Train preferences",
+    "back_to_recommend": "Back to recommendations"
+  },
+  "recommend": {
+    "form_title": "What should I eat?",
+    "meal_type": "Meal type",
+    "auto_fill": "Subtract today's intake from goals",
+    "auto_fill_hint": "Reads /intake/daily for the active user and adjusts targets accordingly.",
+    "submit": "Get recommendations",
+    "submitting": "Generating…",
+    "no_results": "Couldn't generate recommendations. Make sure you have inventory in the active family's currency and have logged at least one preference comparison.",
+    "result_count_one": "{{count}} option",
+    "result_count_other": "{{count}} options",
+    "log_as_meal": "Log this as a meal",
+    "log_as_meal_disabled": "Manual logging only — these are food types, not inventory items"
+  },
+  "meal": {
+    "components_section": "Ingredients",
+    "totals_section": "Totals",
+    "cost": "{{cost}} {{currency}}",
+    "preference_score": "Preference score",
+    "preference_score_value": "{{score}} / 100",
+    "deviations_section": "Macro deviations vs goal"
+  },
+  "preferences": {
+    "title": "Train preferences",
+    "subtitle": "Pick the food you'd rather eat. We use these pairwise choices to learn your tastes (Bradley–Terry model).",
+    "session_count_one": "{{count}} comparison this session",
+    "session_count_other": "{{count}} comparisons this session",
+    "no_history_title": "Not enough history yet",
+    "no_history_body": "Log a few meals first — the system needs consumption history to suggest meaningful pairs.",
+    "fit_button": "Refit model",
+    "fit_hint": "After ~50 new comparisons, refit to update preference scores.",
+    "fit_done": "Model refit: {{items}} items, {{iterations}} iterations",
+    "skip": "Skip this pair",
+    "loading_pair": "Looking up your next pair…",
+    "recorded": "Recorded"
+  },
+  "validation": {
+    "meal_type_required": "Pick a meal type"
+  }
+}

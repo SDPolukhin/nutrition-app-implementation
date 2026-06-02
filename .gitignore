@@ -1,0 +1,24 @@
+# Python (backend)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+dist/
+build/
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log

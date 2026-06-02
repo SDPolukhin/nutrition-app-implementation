@@ -1,0 +1,52 @@
+{
+  "page": {
+    "title": "Parse a receipt",
+    "subtitle": "Upload a photo of a grocery receipt. The system runs OCR, parses line items, and tries to match each one to your food database. You'll review and confirm before anything is added to inventory.",
+    "back_to_inventory": "Inventory"
+  },
+  "upload": {
+    "drop_label": "Drop a receipt image here, or click to choose",
+    "drop_hint": "JPG, PNG, or HEIC up to {{maxMb}} MB",
+    "selected": "Selected: {{name}} ({{size}} KB)",
+    "language": "OCR language",
+    "language_hint": "Tesseract code, e.g. eng, rus, eng+rus. Defaults to your profile setting.",
+    "currency": "Currency",
+    "currency_hint": "ISO code. Optional override — server resolves family default and detected currency otherwise.",
+    "parse": "Parse receipt",
+    "parsing": "Running OCR — this can take a few seconds…",
+    "remove_file": "Choose a different file",
+    "no_file": "No file selected",
+    "take_photo": "Take photo"
+  },
+  "review": {
+    "back_to_upload": "Pick a different receipt",
+    "header_summary": "{{matched}} matched, {{unmatched}} unmatched",
+    "retailer": "Retailer",
+    "no_retailer": "(retailer not detected)",
+    "total": "Detected total",
+    "currency": "Currency for this receipt",
+    "items_section": "Line items",
+    "row_remove": "Remove row (e.g., tax or non-food line)",
+    "raw_text": "Raw OCR text",
+    "parsed_name": "Parsed name",
+    "food": "Food",
+    "qty": "Qty",
+    "total_col": "Total",
+    "confidence": "{{percent}}%",
+    "low_confidence": "Low OCR confidence — verify carefully",
+    "auto_matched_badge": "auto-matched",
+    "unmatched_badge": "unmatched",
+    "save_mappings": "Save the matches I picked for next time",
+    "confirm": "Add {{count}} item(s) to inventory",
+    "confirm_pending": "Adding to inventory…",
+    "added": "Items added to inventory",
+    "missing_food_warning": "{{count}} row(s) still need a food picked.",
+    "removed_row_hint": "Removed rows are skipped on confirm.",
+    "image_preview_alt": "Receipt preview"
+  },
+  "errors": {
+    "no_file": "Pick a receipt image first.",
+    "language_pattern": "Language must look like eng, rus, or eng+rus.",
+    "currency_pattern": "Currency must be three uppercase letters."
+  }
+}

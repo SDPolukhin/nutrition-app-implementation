@@ -1,0 +1,98 @@
+{
+  "profile": {
+    "title": "Your profile",
+    "name": "Display name",
+    "email": "Email",
+    "default_family": "Default family",
+    "receipt_language": "Receipt OCR language",
+    "receipt_language_hint": "Tesseract language code, e.g. eng, rus, eng+rus. Used as the default when uploading receipts.",
+    "save": "Save changes",
+    "saved": "Profile updated"
+  },
+  "families": {
+    "title": "Families",
+    "subtitle": "Personal families are auto-created on signup. Shared families are created by users and managed jointly.",
+    "create": "Create family",
+    "create_title": "Create a shared family",
+    "name": "Family name",
+    "currency": "Currency",
+    "currency_hint": "Three-letter ISO code, e.g. USD, EUR, RUB.",
+    "personal_badge": "Personal",
+    "shared_badge": "Shared",
+    "role": "Your role",
+    "role_admin": "Admin",
+    "role_member": "Member",
+    "members_count_one": "{{count}} member",
+    "members_count_other": "{{count}} members",
+    "created": "Family created",
+    "saved": "Family updated",
+    "details": "Details"
+  },
+  "family_detail": {
+    "edit": "Edit family",
+    "edit_title": "Edit family",
+    "members_section": "Members",
+    "add_member": "Add member",
+    "add_member_title": "Add a family member",
+    "member_email": "Email",
+    "member_email_hint": "The user must already have an account on this instance.",
+    "member_added": "Member added",
+    "member_removed": "Member removed",
+    "member_role_changed": "Role updated",
+    "remove_member": "Remove",
+    "remove_member_title": "Remove member?",
+    "remove_member_confirm": "Remove {{name}} from this family?",
+    "change_role": "Change role",
+    "you_label": "(you)"
+  },
+  "invites": {
+    "title": "Registration invites",
+    "subtitle": "Invite tokens let you onboard new users without opening up registration. The cleartext token is shown exactly once.",
+    "mint": "Mint invite",
+    "mint_title": "Mint a new invite",
+    "bound_email": "Bound to email",
+    "bound_email_hint": "Optional. If set, the invite only works for a registration with this email.",
+    "expires_at": "Expires at",
+    "expires_at_hint": "Optional. Leave empty for no expiry.",
+    "created": "Invite created",
+    "token_label": "Invite token",
+    "token_warning": "Copy this token now — it will not be shown again.",
+    "copy": "Copy",
+    "copied": "Copied to clipboard",
+    "revoke": "Revoke",
+    "revoke_title": "Revoke invite?",
+    "revoke_confirm": "Revoke this unconsumed invite? This cannot be undone.",
+    "revoked": "Invite revoked",
+    "filter_label": "Status filter",
+    "filter": {
+      "all": "All",
+      "unconsumed": "Unconsumed",
+      "consumed": "Consumed",
+      "expired": "Expired"
+    },
+    "status": {
+      "unconsumed": "Unconsumed",
+      "consumed": "Consumed",
+      "expired": "Expired"
+    },
+    "table": {
+      "status": "Status",
+      "bound_email": "Bound email",
+      "expires_at": "Expires",
+      "created_at": "Created",
+      "consumed": "Used",
+      "actions": "Actions",
+      "any_email": "any email",
+      "no_expiry": "no expiry",
+      "empty": "No invites match the current filter."
+    }
+  },
+  "validation": {
+    "name_required": "Name is required",
+    "email_required": "Email is required",
+    "email_invalid": "Enter a valid email address",
+    "currency_invalid": "Currency must be three uppercase letters (e.g., USD)",
+    "language_invalid": "Receipt language must match Tesseract code format (e.g., eng or eng+rus)",
+    "expires_at_in_past": "Expiry must be in the future"
+  }
+}

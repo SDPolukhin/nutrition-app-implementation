@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "GlobalFoodsCatalog",
+  "description": "Bundled catalog of generic, unbranded foods loaded into food_db.food_types at migration time. Validates global_foods.json.",
+  "type": "object",
+  "required": ["version", "generated_at", "entries"],
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "description": "Bumped when the curation policy or row shape changes. Independent from row count.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "generated_at": {
+      "description": "ISO-8601 timestamp recording when this file was last regenerated. Maintainers only — not load-bearing for the upsert.",
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/entry"}
+    }
+  },
+  "$defs": {
+    "entry": {
+      "type": "object",
+      "required": [
+        "external_id",
+        "name_en",
+        "name_ru",
+        "protein_per_100g",
+        "carbs_per_100g",
+        "fat_per_100g",
+        "calories_per_100g"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "external_id": {
+          "description": "Upsert key. Either a USDA FoodData Central numeric id ('171477') when the row is sourced from FDC, or a 'seed:<slug>' synthetic key when the upstream is non-FDC (Rosstat composition tables, hand-curated CIS staples).",
+          "type": "string",
+          "pattern": "^(\\d+|seed:[a-z0-9-]+)$"
+        },
+        "name_en": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "name_ru": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "protein_per_100g": {"type": "integer", "minimum": 0, "maximum": 100},
+        "carbs_per_100g":   {"type": "integer", "minimum": 0, "maximum": 100},
+        "fat_per_100g":     {"type": "integer", "minimum": 0, "maximum": 100},
+        "calories_per_100g":{"type": "integer", "minimum": 0, "maximum": 1000},
+        "servings": {
+          "type": "array",
+          "default": [],
+          "items": {
+            "type": "object",
+            "required": ["label", "grams"],
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "enum": ["cup", "tablespoon", "teaspoon", "serving"]
+              },
+              "grams":      {"type": "number", "exclusiveMinimum": 0, "maximum": 5000},
+              "is_default": {"type": "boolean", "default": false}
+            }
+          }
+        }
+      }
+    }
+  }
+}

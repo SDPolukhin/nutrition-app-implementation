@@ -1,0 +1,52 @@
+{
+  "list": {
+    "title": "Categories",
+    "subtitle": "Organize foods into a tree your family can share. Used by recipes (constraint rules) and analytics (cost-by-category, etc.).",
+    "create_root": "Create root category",
+    "empty": "No categories yet. Create one to get started."
+  },
+  "tree": {
+    "add_child": "Add subcategory",
+    "edit": "Rename / reparent",
+    "delete": "Delete",
+    "view_foods": "View foods",
+    "expand": "Expand",
+    "collapse": "Collapse"
+  },
+  "form": {
+    "create_title": "Create category",
+    "edit_title": "Edit category",
+    "name": "Name",
+    "parent": "Parent category",
+    "parent_none": "(top level)",
+    "parent_hint": "Pick a parent to make this a subcategory, or leave empty to keep it at the top level.",
+    "submit_create": "Create",
+    "submit_save": "Save",
+    "created": "Category created",
+    "saved": "Category updated",
+    "deleted": "Category deleted",
+    "delete_confirm": "Delete \"{{name}}\"? Children categories must be moved or deleted first."
+  },
+  "detail": {
+    "back": "Back to categories",
+    "foods_section": "Foods in this category",
+    "empty": "No foods are assigned to this category yet."
+  },
+  "suggest": {
+    "title": "Suggested categories",
+    "loading": "Looking up suggestions…",
+    "empty": "No category suggestions for this name.",
+    "confidence": "{{percent}}% confident",
+    "group_suggested": "Suggested",
+    "group_all": "All categories"
+  },
+  "assign": {
+    "submit": "Assign to category",
+    "assigned": "Assigned",
+    "no_categories": "Create a category first."
+  },
+  "validation": {
+    "name_required": "Name is required",
+    "name_too_long": "Name is too long (max 100 characters)"
+  }
+}

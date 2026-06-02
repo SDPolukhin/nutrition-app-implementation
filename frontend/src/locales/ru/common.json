@@ -1,0 +1,43 @@
+{
+  "app": {
+    "name": "Трекер питания",
+    "tagline": "Учитывайте, что едите, сколько это стоит и что приготовить дальше."
+  },
+  "nav": {
+    "foods": "Продукты",
+    "inventory": "Запасы",
+    "meals": "Приёмы пищи",
+    "goals": "Цели",
+    "recipes": "Рецепты",
+    "categories": "Категории",
+    "receipts": "Чеки",
+    "recommendations": "Рекомендации",
+    "analytics": "Аналитика",
+    "admin": "Администрирование"
+  },
+  "actions": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "create": "Создать",
+    "update": "Обновить",
+    "delete": "Удалить",
+    "confirm": "Подтвердить",
+    "back": "Назад",
+    "loading": "Загрузка…"
+  },
+  "language": {
+    "label": "Язык",
+    "english": "English",
+    "russian": "Русский"
+  },
+  "family": {
+    "switcher_label": "Активная семья",
+    "personal": "Личная",
+    "no_families": "Семьи не найдены"
+  },
+  "user": {
+    "profile": "Профиль",
+    "families": "Семьи",
+    "logout": "Выйти"
+  }
+}

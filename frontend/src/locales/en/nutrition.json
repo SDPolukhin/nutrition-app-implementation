@@ -1,0 +1,91 @@
+{
+  "goals": {
+    "title": "Nutrition goals",
+    "subtitle": "Daily targets used by the home dashboard, recommendations, and progress rings on the meals page. Goals are per-user, not per-family.",
+    "protein": "Protein (g per day)",
+    "carbs": "Carbs (g per day)",
+    "fat": "Fat (g per day)",
+    "calories": "Calories (kcal per day)",
+    "save": "Save goals",
+    "saved": "Goals saved",
+    "not_set": "No goals set yet. Set them below to start tracking progress.",
+    "updated_at": "Last updated {{date}}"
+  },
+  "meals": {
+    "title": "Meals",
+    "subtitle": "Your personal meal log for the selected date. Items reference inventory entries — both raw foods and prepared dishes.",
+    "today": "Today",
+    "previous_day": "Previous day",
+    "next_day": "Next day",
+    "date": "Date",
+    "log_meal": "Log meal",
+    "empty": "No meals logged for this date.",
+    "delete_confirm": "Delete this meal? This cannot be undone.",
+    "deleted": "Meal deleted"
+  },
+  "meal_types": {
+    "breakfast": "Breakfast",
+    "lunch": "Lunch",
+    "dinner": "Dinner",
+    "snack": "Snack"
+  },
+  "log": {
+    "title": "Log a meal",
+    "meal_type": "Meal type",
+    "occurred_at": "When",
+    "notes": "Notes",
+    "notes_placeholder": "Optional",
+    "items": "Items",
+    "add_item": "Add item",
+    "remove_item": "Remove item",
+    "food_item": "Food",
+    "no_inventory": "Your inventory is empty. Pick the Recipe or Purchase source, or add items first.",
+    "quantity": "Consumed quantity",
+    "unit": "Unit",
+    "remaining": "Remaining: {{quantity}} {{unit}}",
+    "use_all": "Use all",
+    "submit": "Save meal",
+    "logged": "Meal logged",
+    "creating_items": "Preparing items…",
+    "source": {
+      "inventory": "Inventory",
+      "recipe": "Recipe",
+      "purchase": "Purchase"
+    },
+    "recipe": {
+      "template": "Recipe template",
+      "help": "Prepared on submit — kept in inventory if logging fails."
+    },
+    "purchase": {
+      "help": "Added to inventory on submit — kept if logging fails."
+    }
+  },
+  "intake": {
+    "today_title": "Today's intake",
+    "selected_title": "Intake on {{date}}",
+    "no_meals": "No meals logged.",
+    "vs_target": "{{actual}} / {{target}} {{unit}}",
+    "actual_only": "{{actual}} {{unit}}",
+    "no_goal_hint": "Set goals to see progress bars."
+  },
+  "macros": {
+    "protein": "Protein",
+    "carbs": "Carbs",
+    "fat": "Fat",
+    "calories": "Calories",
+    "grams_unit": "g",
+    "kcal_unit": "kcal"
+  },
+  "validation": {
+    "target_positive": "Target must be greater than 0",
+    "protein_max": "Protein target must be at most 1000",
+    "carbs_max": "Carbs target must be at most 2000",
+    "fat_max": "Fat target must be at most 500",
+    "calories_max": "Calories target must be at most 10000",
+    "items_required": "Add at least one item",
+    "food_item_required": "Pick an inventory item",
+    "quantity_positive": "Quantity must be greater than 0",
+    "recipe_incomplete": "Pick a template and fill in the ingredients",
+    "purchase_incomplete": "Pick a food and a quantity for the purchase"
+  }
+}

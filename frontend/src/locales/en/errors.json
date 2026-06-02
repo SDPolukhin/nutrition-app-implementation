@@ -1,0 +1,15 @@
+{
+  "title": "Something went wrong",
+  "generic": "Unexpected error. Please try again.",
+  "network": "Could not reach the server. Check your connection and try again.",
+  "unauthorized": "Your session has expired. Please log in again.",
+  "forbidden": "You don't have permission to do that.",
+  "not_found": "The requested resource was not found.",
+  "conflict": "That request conflicts with current state.",
+  "codes": {
+    "REGISTRATION_DISABLED": "Registration is currently disabled on this instance.",
+    "INVITE_INVALID": "That invite token is invalid, expired, or already used.",
+    "INVALID_CREDENTIALS": "Invalid email or password.",
+    "EMAIL_TAKEN": "An account with that email already exists."
+  }
+}

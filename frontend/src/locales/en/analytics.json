@@ -1,0 +1,121 @@
+{
+  "page": {
+    "title": "Analytics",
+    "subtitle": "Cost and nutrition breakdowns for the active family across a date range. All numbers are derived from inventory + meal events; nothing is precomputed.",
+    "trends_link": "Weekly trends",
+    "back_to_analytics": "Back to analytics"
+  },
+  "range": {
+    "start_date": "Start date",
+    "end_date": "End date",
+    "preset_label": "Preset",
+    "presets": {
+      "7d": "Last 7 days",
+      "30d": "Last 30 days",
+      "90d": "Last 90 days",
+      "ytd": "Year to date"
+    }
+  },
+  "category_breakdown": {
+    "title": "Category breakdown",
+    "subtitle_recipes": "Cost and macros side by side. Prepared dishes appear under their template's category. Click a slice to drill into its subcategories, or use the legend to hide categories you're not currently interested in.",
+    "subtitle_ingredients": "Prepared dishes are split back into the ingredients you cooked them from — the meal's cost and macros are reattributed across the raw ingredients' categories.",
+    "reset": "Reset view",
+    "toggle": {
+      "recipes": "Recipes",
+      "ingredients": "Ingredients"
+    },
+    "expanded_label": "Expanded",
+    "uncategorized": "Uncategorized",
+    "other_slice": "other",
+    "no_data": "Nothing to show.",
+    "empty": "No data for this range yet.",
+    "expand": "Expand {{name}}",
+    "collapse": "Collapse {{name}}",
+    "hide": "Hide {{name}}",
+    "show": "Show {{name}}",
+    "info_button": "Show foods in {{name}}",
+    "info": {
+      "title": "{{name}} — foods in this range",
+      "empty": "No foods contributed in this range.",
+      "hint_categorized": "Click a food to view or change its category assignment.",
+      "hint_uncategorized": "These foods have no category yet. Click any of them to assign one — the analytics will sharpen on the next refresh.",
+      "col_food": "Food",
+      "col_cost": "Cost",
+      "col_protein": "Protein",
+      "col_carbs": "Carbs",
+      "col_fat": "Fat",
+      "col_meals": "Meals"
+    },
+    "metrics": {
+      "cost": "Cost",
+      "protein": "Protein",
+      "carbs": "Carbs",
+      "fat": "Fat"
+    },
+    "units": {
+      "currency": "",
+      "grams": "g"
+    },
+    "legend": {
+      "category": "Category",
+      "cost": "Cost",
+      "protein": "Protein",
+      "carbs": "Carbs",
+      "fat": "Fat"
+    }
+  },
+  "intake_trends": {
+    "title": "Intake over time",
+    "subtitle": {
+      "daily": "One bar per day. The dashed red line is your daily goal.",
+      "weekly": "One bar per ISO week (Mon–Sun). The dashed red line is a week's worth of your daily goal.",
+      "monthly": "One bar per calendar month. The dashed red line approximates a month's worth of your daily goal."
+    },
+    "empty": "No meals logged in this range.",
+    "no_goal_hint": "Set goals in Nutrition to display a target line.",
+    "target": "Target: {{value}} {{unit}}",
+    "target_label": "Target",
+    "calories": {
+      "title": "Calories",
+      "unit": "kcal"
+    },
+    "protein": {
+      "title": "Protein",
+      "unit": "g"
+    }
+  },
+  "waste_rate": {
+    "title": "Waste rate",
+    "overall": "Overall waste",
+    "by_category": "By category",
+    "table_category": "Category",
+    "table_rate": "Rate",
+    "empty": "No disposal events recorded."
+  },
+  "cost_efficiency": {
+    "title": "Cost efficiency",
+    "per_calorie": "Cost per calorie",
+    "per_gram_protein": "Cost per g protein",
+    "by_food_section": "Cost per g protein by food",
+    "table_food": "Food",
+    "table_cost": "Cost / g protein",
+    "empty": "Not enough data."
+  },
+  "trends": {
+    "title": "Weekly trends",
+    "metric_label": "Metric",
+    "metrics": {
+      "total_cost": "Total cost",
+      "total_calories": "Total calories consumed",
+      "meal_count": "Meals logged"
+    },
+    "weeks_label": "Weeks",
+    "empty": "No data points to chart yet.",
+    "axis_week": "Week",
+    "axis_value": "Value"
+  },
+  "validation": {
+    "end_before_start": "End date cannot be before the start date"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "list": {
+    "title": "Inventory",
+    "subtitle": "Items currently in stock for the active family. Add items here for one-off purchases, or scan a receipt to add a batch.",
+    "add": "Add item",
+    "scan_receipt": "Scan receipt",
+    "empty": "Your inventory is empty.",
+    "remaining_col": "Remaining",
+    "acquired_col": "Acquired",
+    "actions_col": "",
+    "history_link": "History",
+    "consume": "Consume",
+    "dispose": "Dispose",
+    "delete": "Delete",
+    "delete_title": "Delete inventory item?",
+    "delete_confirm": "This permanently removes the item and its history. Use \"Dispose\" instead if you actually consumed or threw it away.",
+    "delete_cancel": "Cancel",
+    "deleted": "Item deleted"
+  },
+  "add": {
+    "title": "Add inventory item",
+    "food": "Food",
+    "food_required": "Pick a food first",
+    "acquired_date": "Acquired on",
+    "initial_quantity": "Quantity",
+    "unit": "Unit",
+    "cost": "Cost",
+    "currency": "Currency",
+    "currency_hint": "Three-letter ISO code. Leave empty to use the family default.",
+    "receipt_line_item": "Receipt line item",
+    "receipt_line_item_hint": "Optional. The exact text from the receipt — useful when reviewing later.",
+    "submit": "Add",
+    "added": "Item added"
+  },
+  "history": {
+    "title": "Item history",
+    "back": "Back to inventory",
+    "record": "Record event",
+    "empty": "No events recorded yet.",
+    "event_type": "Event",
+    "quantity": "Quantity",
+    "occurred_at": "When",
+    "related": "Linked to",
+    "cost": "Cost"
+  },
+  "record": {
+    "title": "Record inventory event",
+    "event_type": "Event type",
+    "quantity": "Quantity",
+    "quantity_with_unit": "Quantity ({{unit}})",
+    "remaining": "Remaining: {{quantity}} {{unit}}",
+    "use_all": "Use all",
+    "submit": "Record",
+    "recorded": "Event recorded"
+  },
+  "events": {
+    "CONSUMED": "Consumed",
+    "COOKED_INTO": "Cooked into",
+    "DISPOSED": "Disposed",
+    "OTHER": "Other"
+  },
+  "origin": {
+    "PURCHASED": "Purchased",
+    "PREPARED": "Prepared",
+    "MANUAL": "Manual"
+  },
+  "units": {
+    "grams": "grams",
+    "cup": "cup",
+    "tablespoon": "tablespoon",
+    "teaspoon": "teaspoon",
+    "serving": "serving"
+  },
+  "validation": {
+    "food_required": "Pick a food",
+    "quantity_positive": "Quantity must be greater than 0",
+    "currency_invalid": "Currency must be three uppercase letters (e.g., USD)"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "app": {
+    "name": "Nutrition Tracker",
+    "tagline": "Track what you eat, what it costs, and what to cook next."
+  },
+  "nav": {
+    "foods": "Foods",
+    "inventory": "Inventory",
+    "meals": "Meals",
+    "goals": "Goals",
+    "recipes": "Recipes",
+    "categories": "Categories",
+    "receipts": "Receipts",
+    "recommendations": "Recommendations",
+    "analytics": "Analytics",
+    "admin": "Admin"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "create": "Create",
+    "update": "Update",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "back": "Back",
+    "loading": "Loading…"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "russian": "Русский"
+  },
+  "family": {
+    "switcher_label": "Active family",
+    "personal": "Personal",
+    "no_families": "No families found"
+  },
+  "user": {
+    "profile": "Profile",
+    "families": "Families",
+    "logout": "Log out"
+  }
+}

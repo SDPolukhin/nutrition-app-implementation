@@ -1,0 +1,97 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg14
+    environment:
+      POSTGRES_DB: nutrition_db
+      POSTGRES_USER: app
+      POSTGRES_PASSWORD: password
+      # Pin the cluster's collation/ctype so case-insensitive matching
+      # (ILIKE, pg_trgm) behaves predictably on non-ASCII text regardless
+      # of the host system's locale.
+      POSTGRES_INITDB_ARGS: "--encoding=UTF8 --locale=en_US.UTF-8"
+      LANG: en_US.UTF-8
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./scripts/init-db.sh:/docker-entrypoint-initdb.d/01-init.sh:ro
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U app -d nutrition_db"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  ollama:
+    image: ollama/ollama:latest
+    environment:
+      # Model the entrypoint pulls and the healthcheck verifies. The
+      # `app` service reads the same shell variable for OLLAMA_MODEL so
+      # both halves of the stack stay in sync. Default keeps multilingual
+      # coverage (Russian, CJK, Arabic, Hebrew).
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:8b}
+    volumes:
+      - ollama_models:/root/.ollama
+    ports:
+      - "11434:11434"
+    # Start the daemon, wait for it to accept calls, pull the configured
+    # model, then hand control back to the daemon. The pull is
+    # idempotent — on subsequent boots the named volume already holds
+    # the blobs and `pull` returns within milliseconds. The healthcheck
+    # only flips to healthy once the model is present, so the app
+    # container never opens a request against a missing model.
+    entrypoint: ["/bin/bash", "-c"]
+    command:
+      - |
+        /bin/ollama serve &
+        pid=$$!
+        until /bin/ollama list >/dev/null 2>&1; do sleep 1; done
+        /bin/ollama pull "$$OLLAMA_MODEL"
+        wait $$pid
+    healthcheck:
+      test: ["CMD-SHELL", "ollama list | grep -qF \"$$OLLAMA_MODEL\""]
+      interval: 5s
+      timeout: 5s
+      retries: 60
+      start_period: 30s
+
+  app:
+    build: ./backend
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
+      ollama:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql+psycopg://app_user:password@postgres:5432/nutrition_db
+      DATABASE_ADMIN_URL: postgresql+psycopg://nutrition_admin:password@postgres:5432/nutrition_db
+      REDIS_URL: redis://redis:6379/0
+      JWT_SECRET: dev-secret-change-me
+      OLLAMA_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:8b}
+      # Anyone can self-register. The "closed" and "invite" modes are
+      # implemented but disabled in dev for convenience. See
+      # components/user/component.md (Registration Modes).
+      REGISTRATION_MODE: open
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend/app:/app/app
+      # Bind-mount migrations + alembic.ini so new revision files and
+      # env.py changes take effect on `restart` without an image rebuild.
+      - ./backend/migrations:/app/migrations
+      - ./backend/alembic.ini:/app/alembic.ini:ro
+    # Apply alembic migrations on every container start before launching
+    # uvicorn. `upgrade head` is a no-op once schemas are current, so
+    # this is safe to run unconditionally on restart.
+    command: ["sh", "-c", "alembic upgrade head && exec uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload"]
+
+volumes:
+  pgdata:
+  ollama_models:
